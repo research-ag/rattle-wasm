@@ -1,5 +1,7 @@
 # The ICRC-1 ledger, built for a test deploy
 
+A later build, a kept module whose state survives upgrades, is in [`kept`](kept/README.md).
+
 `icrc1_ledger.wasm` is the release module of `icrc1_ledger` (`../icrc1_ledger.rt`) at commit c712dae20, the tip of
 `wasm-backend-icrc1-proved`. `icrc1_ledger.did` is its Candid interface, copied from the header comment of
 `icrc1_ledger.rt`, with the install argument on the service. `SHA256SUMS` has the checksums of both.
